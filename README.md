@@ -43,5 +43,5 @@ O objetivo é criar um sistema simples que permita **depósitos, saques e visual
 1. **Clone este repositório (se estiver no GitHub)**:
 
    ```bash
-   git clone https://github.com/AlcidesThiago2016/sistema-bancario-dio.git
+   git clone https://github.com/AlcidesThiago2016/Desafio-DIO-Criando-um-Sistema-Banc-rio-com-Python.git
    cd sistema-bancario-dio
